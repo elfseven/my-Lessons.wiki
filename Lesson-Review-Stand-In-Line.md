@@ -1,4 +1,4 @@
-## 55.Lesson Review Stand In Line
+55.Lesson Review Stand In Line
 
 ### Details
 In Computer Science a queue is an abstract Data Structure where items are kept in order. New items can be added at the back of the queue and old items are taken off from the front of the queue.
@@ -20,8 +20,22 @@ Use an array function you learned to remove the first element from array arr
 Return the element removed
 
 Code Solution:
-`function queue(arr, item) {`
-  `// Your code here`
-  `arr.push(item);`
-  `return arr.shift();;  // Change this line`
-`}`
+
+    function queue(arr, item) { 
+      // Your code here  
+      arr.push(item);  
+    return arr.shift();  // Change this line
+    }
+
+
+### Code Explanation:
+Pushes item at the end of arr
+Calls shift on arr to get the first item and stores it in removed
+Returns removed
+### Example Run
+
+* Test queue([2], 1); runs
+* The queue function is called. arr becomes [2]. item becomes 1.
+* arr.push(item); Pushes 1 to [2]. So arr is now [2,1]
+* var removed = arr.shift(); Removes the first element. So arr is now [1]. 2 has been removed and is stored in removed
+* return removed; 2 is returned
